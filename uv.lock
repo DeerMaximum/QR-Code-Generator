@@ -1863,7 +1863,7 @@ wheels = [
 
 [[package]]
 name = "qr-generator"
-version = "2.1.21"
+version = "2.2"
 source = { virtual = "." }
 default-groups = "all"
 dependencies = [
